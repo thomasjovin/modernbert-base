@@ -1,0 +1,4 @@
+model/model.safetensors
+.DS_Store
+__pycache__/
+.venv/
