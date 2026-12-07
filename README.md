@@ -1,6 +1,6 @@
 # ModernBERT-base
 
-Offline mirror of [Answer.AI / LightOn's ModernBERT-base](https://huggingface.co/answerdotai/ModernBERT-base), for use on machines that can access GitHub but cannot access Hugging Face.
+Offline mirror of [Answer.AI / LightOn's ModernBERT-base](https://huggingface.co/answerdotai/ModernBERT-base).
 
 This is the original pretrained English checkpoint: approximately 149 million parameters, 22 layers, and support for up to 8,192 tokens. The weights and tokenizer are unmodified.
 
